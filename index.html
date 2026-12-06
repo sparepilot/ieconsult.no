@@ -174,6 +174,9 @@ html[data-lang=no] [lang=en]{display:none}html[data-lang=en] [lang=no]{display:n
 .tl .now2 .yr2{font-weight:800;color:#faac19}
 .tl .now2 p{color:#dcefe6}
 .hist .note{margin-top:18px;color:var(--mut);font-size:15px;max-width:60em}
+.hist .wrap{position:relative}
+.ruler{position:absolute;right:-60px;bottom:-78px;width:min(640px,62vw);aspect-ratio:1330/185;background:url(img/ruler.png) center/contain no-repeat;transform:rotate(-4.5deg);pointer-events:none;z-index:2}
+@media(max-width:700px){.ruler{width:72vw;right:-18vw;bottom:-34px}}
 @media(max-width:900px){.tl{grid-template-columns:repeat(2,minmax(0,1fr))}.hist .head{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){.tl{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -191,6 +194,7 @@ html[data-lang=no] [lang=en]{display:none}html[data-lang=en] [lang=no]{display:n
   </ol>
   <p class="note" lang="no">Ved rehabilitering starter vi ofte med gamle tegninger som denne. Vi tolker dem, sjekker mot bygget og prosjekterer nye anlegg i BIM.</p>
   <p class="note" lang="en">In refurbishment we often start from old drawings like this one. We interpret them, check them against the building and design the new systems in BIM.</p>
+  <span class="ruler" aria-hidden="true"></span>
 </div></section>
 
 <style>
